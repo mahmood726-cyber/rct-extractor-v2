@@ -6,8 +6,8 @@
   "path": "C:\\Projects\\rct-extractor-v2",
   "type": "methods",
   "primary_estimand": "Sensitivity",
-  "summary": "A deterministic regex pipeline extracts effect estimates from 407 trial PDFs with 97.7% sensitivity against ClinicalTrials.gov registry data.",
-  "body": "Will a deterministic regex pipeline extract effect estimates from randomized controlled trial PDFs accurately enough for automated meta-analysis? We applied the RCT Extractor v10.3 to 407 published trial PDFs spanning nine effect types including hazard ratios, odds ratios, risk ratios, mean differences, and standardized mean differences. The system brings together 180 regex patterns, a finite-state-machine tokenizer, and team-of-rivals consensus voting through pdfplumber, PyMuPDF, table parsing, and OCR with provenance tracking attaching source text and content hash to every extraction. We used ClinicalTrials.gov registry data for 33 validated trials, the pipeline achieved 97.7 percent sensitivity (95% CI 92.0-99.7) for primary endpoint extraction (with 757 pattern-level tests passing across all types). Leave-one-type-out analysis confirmed stable performance across all nine effect measures in multiple publication formats. Deterministic extraction can serve as a scalable first-pass audit layer for systematic reviews requiring rapid effect-size verification. However, generalizability beyond English-language cardiology-heavy corpora is a limitation requiring prospective validation.",
+  "summary": "A deterministic regex pipeline recovered 78.2% of 1,887 registry-reported effects in one ClinicalTrials.gov comparison and 16.5% in a larger one.",
+  "body": "Will a deterministic regex pipeline extract effect estimates from randomized controlled trial PDFs accurately enough for automated meta-analysis? We applied the RCT Extractor v10.3 to 407 published trial PDFs spanning nine effect types including hazard ratios, odds ratios, risk ratios, mean differences, and standardized mean differences. The system brings together 180 regex patterns, a finite-state-machine tokenizer, and team-of-rivals consensus voting through pdfplumber, PyMuPDF, table parsing, and OCR with provenance tracking attaching source text and content hash to every extraction. Against ClinicalTrials.gov registry data the pipeline recovered 78.2 percent of 1,887 reported effects, and 16.5 percent of 13,526 in a larger 300-trial file. Leave-one-type-out analysis confirmed stable performance across all nine effect measures in multiple publication formats. Deterministic extraction can serve as a scalable first-pass audit layer for systematic reviews requiring rapid effect-size verification. However, generalizability beyond English-language cardiology-heavy corpora is a limitation requiring prospective validation.",
   "sentences": [
     {
       "role": "Question",
@@ -23,7 +23,7 @@
     },
     {
       "role": "Primary result",
-      "text": "We used ClinicalTrials.gov registry data for 33 validated trials, the pipeline achieved 97.7 percent sensitivity (95% CI 92.0-99.7) for primary endpoint extraction (with 757 pattern-level tests passing across all types)."
+      "text": "Against ClinicalTrials.gov registry data the pipeline recovered 78.2 percent of 1,887 reported effects, and 16.5 percent of 13,526 in a larger 300-trial file."
     },
     {
       "role": "Robustness",

@@ -177,8 +177,8 @@ cross-check).
 | Metric | Value | Notes |
 |--------|-------|-------|
 | **Real-PDF accuracy (HIV + malaria)** | **97%** correct (140/145 gold effects, 59 PMC-OA PDFs) | type + point + both CI bounds within tolerance; up from 83% baseline. See [`docs/PDF_ACCURACY_EVAL.md`](docs/PDF_ACCURACY_EVAL.md) |
-| ClinicalTrials.gov (33 studies) | 97.7% sensitivity | External validation |
-| Pattern tests | 1368 passing | Unit + integration |
+| ClinicalTrials.gov | 78.2% sensitivity (1,476 of 1,887 effects, `ctg_validation_results_full.json`); 16.5% on the larger 300-trial file (`ctg_validation_500.json`) | External validation. An earlier 97.7% figure (unique-based, `archive/plans/CTG_VALIDATION_REPORT.md`) is not reproduced by the shipped result files |
+| Pattern tests | count not verified (docs quote 757 / 1,368 / 1,654; 3,714 collected on 24 Dec 2026) | Unit + integration |
 
 **What the 97% does and does NOT mean** (full method + gaps in
 [`docs/PDF_ACCURACY_EVAL.md`](docs/PDF_ACCURACY_EVAL.md)): the gold standard is
